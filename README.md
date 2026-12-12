@@ -4,6 +4,8 @@ Le code de la vidéo « Angular 22 : les bases (composants, signals, routes) » 
 [ItSkillsMaker](https://www.youtube.com/@ItSkillsMaker) : une petite boutique avec un catalogue, une fiche produit,
 un panier et une commande.
 
+▶️ La vidéo : https://youtu.be/0TvspS6U_PE
+
 | Dossier | Contenu |
 |---|---|
 | `src/app/` | La boutique : composants, service, routes, formulaire |
