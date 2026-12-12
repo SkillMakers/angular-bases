@@ -1,0 +1,10 @@
+import { Component, signal } from '@angular/core';
+import { CarteProduit } from '../app/carte-produit';
+@Component({ selector: 'app-e1', template: `@for (p of liste(); ) { <li>{{ p }}</li> }` })
+export class E1 { liste = signal([1]); }
+@Component({ selector: 'app-e2', imports: [CarteProduit], template: `<app-carte-produit />` })
+export class E2 {}
+@Component({ selector: 'app-e3', template: `<app-carte-produit />` })
+export class E3 {}
+@Component({ selector: 'app-e4', template: `<p>Total : {{ total }}</p>` })
+export class E4 { total = signal(1); }

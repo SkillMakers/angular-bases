@@ -1,0 +1,30 @@
+▶ Boutique
+  ✔ recalcule le total quand on ajoute un article (31.2946ms)
+  ✔ affiche le catalogue, désactive un produit épuisé et remplit le panier (118.0899ms)
+  ✔ affiche un message quand le catalogue est en erreur (44.9803ms)
+  ✔ remplit l'input id avec le paramètre de l'URL (63.603ms)
+  ✔ refuse la commande tant que le panier est vide (141.9654ms)
+  ✔ valide le formulaire puis confirme la commande (61.9559ms)
+✔ Boutique (464.5099ms)
+[casse] lignes affichées : 20 €, 30 € | Total : 20 € | tableau réel : 20,30
+▶ Pièges
+  ✔ bouton « casse » (169.2201ms)
+[juste] lignes affichées : 20 €, 30 € | Total : 50 € | tableau réel : 20,30
+  ✔ bouton « juste » (56.0622ms)
+[sans clic] lignes affichées : 1
+  ✔ appelé sans clic, le tableau muté ne change rien à l’écran (46.7806ms)
+[sans signal] champ : chargement | signal : prêt
+  ✔ une propriété modifiée après un délai ne rafraîchit pas l’écran, un signal oui (80.6793ms)
+✔ Pièges (355.2488ms)
+▶ Signals
+  ✔ recalcule le total et sauvegarde la quantité (55.4179ms)
+  ✔ ne recalcule un computed que si une de ses sources a changé (0.8368ms)
+✔ Signals (59.5101ms)
+ℹ tests 12
+ℹ suites 3
+ℹ pass 12
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3918.6886
